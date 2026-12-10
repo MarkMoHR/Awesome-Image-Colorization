@@ -252,6 +252,7 @@ A collection of **Deep Learning** based Image Colorization papers and correspond
 | Natural Gray-Scale | [Control Color: Multimodal Diffusion-based Interactive Image Colorization](https://arxiv.org/abs/2402.10855) | text, stroke, exemplar | arxiv 24.02 | [[code]](https://github.com/ZhexinLiang/Control-Color) [[project]](https://zhexinliang.github.io/Control_Color/) |
 | Natural Gray-Scale | [Versatile Vision Foundation Model for Image and Video Colorization](https://dl.acm.org/doi/abs/10.1145/3641519.3657509) | text, scribble, exemplar | SIGGRAPH 2024 | |
 | Line art | [OmniColor: A Unified Framework for Multi-modal Lineart Colorization](https://arxiv.org/abs/2603.27531) | text, scribble, exemplar | ECCV 2026 | [[code]](https://github.com/zhangxulu1996/OmniColor) |
+| Natural Gray-Scale | [OmniRecolor: Compositional Multimodal Image Recoloring via Diffusion Flow Composition](https://dl.acm.org/doi/10.1145/3829340.3842291) | text, palette, exemplar | SIGGRAPH Asia 2026 | [[code]](https://github.com/Capeisen/OmniRecolor) |
 
 
 ### 2.6 Interactive Colorization
