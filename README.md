@@ -55,6 +55,7 @@ A collection of **Deep Learning** based Image Colorization papers and correspond
 | Palette.fm | Emil Wallner | [[link]](https://palette.fm/) |
 | ArtImageHub | artimagehub.com | [[link]](https://artimagehub.com/old-photo-restoration) |
 | PhotoRestore | photorestore.io | [[link]](https://photorestore.io/colorize-photos) |
+| Colorize Photos | colorize.photos | [[link]](https://colorize.photos/) |
 
 
 ### 1.2 Papers
