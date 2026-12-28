@@ -191,6 +191,8 @@ A collection of **Deep Learning** based Image Colorization papers and correspond
 | Line art / Sketch | [TopoColor: Topology-Aware Region Correspondence for Line Art Colorization](https://ieeexplore.ieee.org/document/11659100) | TVCG 2026 |  | 
 | Line art | [PaletteAgent: Self-Evolving Correction for Line-Art Colorization](https://aclanthology.org/2026.findings-emnlp.289/) (also text-based) | EMNLP 2026 |  |
 | Line art / Sketch | [Progressive Style Transfer for Exemplar-based Open-world Sketch Colorization](https://ieeexplore.ieee.org/abstract/document/11793402) | TIP 2026 | [[code]](https://github.com/Vincotto/ProST) | 
+| Line art | [LACo: A Lightweight Adapter for Data-Efficient Line Art Colorization with Foundation Models](https://arxiv.org/abs/2612.38176) | arxiv 26.12 | [[code]](https://github.com/tobby-cpu/LACo_code)  |
+| Line art | [BoxRef: Box-wise Reference Color Selection with Localized DINO Features for Anime Line Art Colorization](https://openaccess.thecvf.com/content/WACV2027/papers/Sato_BoxRef_Box-wise_Reference_Color_Selection_with_Localized_DINO_Features_for_WACV_2027_paper.pdf) | WACV 2027 |  |
 
 
 ### 2.3 Based on palette
@@ -302,7 +304,6 @@ A collection of **Deep Learning** based Image Colorization papers and correspond
 | Natural Gray-Scale | [BiSTNet: Semantic Image Prior Guided Bidirectional Temporal Feature Fusion for Deep Exemplar-based Video Colorization](https://arxiv.org/abs/2212.02268) | TPAMI 2024 | [[code]](https://github.com/yyang181/BiSTNet) [[project]](https://yyang181.github.io/BiSTNet/) |
 | Natural Gray-Scale | [Exemplar-based Video Colorization with Long-term Spatiotemporal Dependency](https://arxiv.org/abs/2303.15081) | KBS 2024 |  |
 | Natural Gray-Scale | [ColorMNet: A Memory-based Deep Spatial-Temporal Feature Propagation Network for Video Colorization](https://arxiv.org/abs/2404.06251) | ECCV 2024 | [[code]](https://github.com/yyang181/colormnet) [[project]](https://yyang181.github.io/colormnet/) |
-
 
 - Sketch / Line arts
 
